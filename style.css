@@ -139,3 +139,8 @@ p { margin: 0 0 1em; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Seite "Bald verfügbar" (Branch bald) */
+body.soon { min-height: 100vh; display: flex; flex-direction: column; }
+.soon-main { flex: 1; display: flex; align-items: center; padding: 96px 0; }
+.soon-lead { margin: 0 auto 2em; }
