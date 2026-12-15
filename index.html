@@ -6,18 +6,13 @@
   <title>TS RaceTec – Software für Motorsport-Fotografen</title>
   <meta name="description" content="TS RaceTec entwickelt Software für Motorsport- und Trackday-Fotografen: KI-gestützte Bilderkennung, die Fotos automatisch nach Fahrer sortiert.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true"></span>TS&nbsp;RaceTec</a>
-    <nav class="nav-links" aria-label="Hauptnavigation">
-      <a href="#ablauf">Ablauf</a>
-      <a href="#funktionen">Funktionen</a>
-      <a href="#kontakt">Kontakt</a>
-    </nav>
+    <a href="index.html" class="logo">TS&nbsp;RaceTec</a>
   </div>
 </header>
 
@@ -25,12 +20,13 @@
 
   <section class="hero">
     <div class="wrap narrow">
-      <p class="eyebrow">Software für Motorsport- und Trackday-Fotografen</p>
-      <h1>Rennfotos automatisch<br><span class="accent">nach Fahrer sortiert.</span></h1>
+      <h1>Rennfotos sortiert und verkauft, <span class="accent">noch an der Strecke.</span></h1>
       <p class="lead">
-        TS RaceTec entwickelt eine Desktop-Software mit KI-gestützter Bilderkennung. Sie erkennt
-        Fahrer und Motorrad auf deinen Fotos und fasst die Bilder jedes Fahrers zusammen. Das
-        funktioniert auch dann, wenn die Startnummer verdeckt oder nicht lesbar ist.
+        TS RaceTec entwickelt eine Desktop-Software für Motorsport- und Trackday-Fotografen.
+        Sie erkennt Fahrer und Motorrad auf deinen Fotos und sortiert die Bilder nach Fahrer,
+        auch wenn die Startnummer verdeckt oder nicht lesbar ist. Noch während des Events
+        finden Fahrer ihre Bilder über ihre Startnummer auf einem Bildschirm an deinem Stand
+        und bezahlen direkt vor Ort per Karte.
       </p>
       <div class="hero-cta">
         <a href="mailto:kontakt@ts-racetec.de" class="btn">Kontakt aufnehmen</a>
@@ -43,38 +39,37 @@
     <div class="wrap narrow">
       <h2>Fotografieren ist der schnelle Teil.</h2>
       <p>
-        Nach einem Renn- oder Trackday liegen viele tausend Bilder auf der Speicherkarte, und das
-        Sortieren nach Fahrer kostet oft mehr Zeit als das Fotografieren selbst. Bei Gegenlicht,
-        in Schräglage oder bei einem verdeckten Nummernfeld stößt auch eine reine
-        Startnummernerkennung an ihre Grenzen.
+        Nach einem Renn- oder Trackday liegen viele tausend Bilder auf der Speicherkarte. Das
+        Sortieren nach Fahrer kostet oft mehr Zeit als das Fotografieren selbst, und wenn die
+        Bilder endlich fertig sind, sind die Fahrer längst zu Hause. Am meisten verkaufst du,
+        solange sie noch an der Strecke stehen.
       </p>
     </div>
   </section>
 
   <section id="ablauf" class="section">
     <div class="wrap">
-      <p class="eyebrow">Ablauf</p>
-      <h2>Von der Speicherkarte zum Fahrerordner</h2>
+      <h2>So läuft ein Event mit TS RaceTec</h2>
       <ol class="steps">
         <li>
-          <span class="step-no">01</span>
-          <h3>Importieren</h3>
-          <p>Du wählst den Bildordner aus. Deine Originaldateien bleiben unverändert.</p>
+          <h3>Einspielen und sichten</h3>
+          <p>Du spielst deine Fotos ein, auf einmal oder zwischendurch in mehreren Runden. Beim Durchsehen entscheidest du per Tastendruck, welche Bilder du behältst. Deine Originaldateien bleiben unverändert.</p>
         </li>
         <li>
-          <span class="step-no">02</span>
-          <h3>Erkennen</h3>
-          <p>Die Software erkennt jedes Motorrad mit Fahrer im Bild, auch wenn mehrere Fahrer zu sehen sind.</p>
+          <h3>Automatisch nach Fahrer gruppieren</h3>
+          <p>Während du sichtest, erkennt die Software im Hintergrund jedes Motorrad mit Fahrer. Ein eigens trainiertes Modell vergleicht Motorrad, Lackierung, Helm und Kombi und fasst die Bilder jedes Fahrers zu einer Gruppe zusammen.</p>
         </li>
         <li>
-          <span class="step-no">03</span>
-          <h3>Zuordnen</h3>
-          <p>Ein eigens trainiertes Modell vergleicht Motorrad, Lackierung, Helm und Kombi und gruppiert die Bilder nach Fahrer.</p>
+          <h3>Prüfen und Startnummern vergeben</h3>
+          <p>Wo die Software unsicher ist, fragt sie nach, statt zu raten. Du bestätigst ähnliche Gruppen, vergibst je Gruppe eine Startnummer und exportierst auf Wunsch einen Ordner pro Startnummer.</p>
         </li>
         <li>
-          <span class="step-no">04</span>
-          <h3>Prüfen &amp; exportieren</h3>
-          <p>Unsichere Fälle werden zur Prüfung markiert, statt geraten zu werden. Danach exportierst du einen Ordner pro Fahrer.</p>
+          <h3>Kundenanzeige am Stand</h3>
+          <p>Ein zweiter Bildschirm zeigt die sortierten Bilder im Vollbild. Fahrer tippen ihre Startnummer ein und sehen sofort ihre Fotos. Neue Bilder erscheinen dort, sobald du sie zugeordnet hast.</p>
+        </li>
+        <li>
+          <h3>Direkt vor Ort verkaufen</h3>
+          <p>Bezahlt wird per Karte über ein SumUp-Terminal am Stand. Mit jedem Kauf legt die Software den Fahrer als Kunden an, mit Startnummer und den gekauften Bildern.</p>
         </li>
       </ol>
     </div>
@@ -82,32 +77,31 @@
 
   <section id="funktionen" class="section alt">
     <div class="wrap">
-      <p class="eyebrow">Funktionen</p>
       <h2>Gebaut für den Renntag</h2>
       <div class="features">
         <article class="feature">
           <h3>Startnummer optional</h3>
-          <p>Die Erkennung arbeitet visuell. Eine lesbare Startnummer dient als zusätzlicher Hinweis, ist aber keine Voraussetzung.</p>
+          <p>Die Erkennung arbeitet visuell. Fahrer werden auch dann zusammengefasst, wenn ihre Nummer auf vielen Bildern nicht zu sehen ist.</p>
         </article>
         <article class="feature">
           <h3>Präzision zuerst</h3>
-          <p>Lieber ein Fahrer in zwei Ordnern als ein fremdes Foto im falschen Ordner. Grenzfälle legst du selbst fest.</p>
+          <p>Lieber ein Fahrer in zwei Gruppen als ein fremdes Foto in der falschen. Grenzfälle entscheidest du selbst.</p>
         </article>
         <article class="feature">
-          <h3>Läuft lokal</h3>
-          <p>Die Verarbeitung läuft auf deinem eigenen Rechner. Deine Bilder werden nicht hochgeladen.</p>
+          <h3>Arbeitet offline</h3>
+          <p>Die Verarbeitung läuft auf deinem eigenen Rechner, ohne Internet an der Strecke. Deine Bilder werden nirgends hochgeladen.</p>
         </article>
         <article class="feature">
-          <h3>Schnelle Kontrolle</h3>
-          <p>Große Vorschaubilder und Tastenkürzel zum Bestätigen, Zusammenführen und Aussortieren. Jede Änderung lässt sich rückgängig machen.</p>
+          <h3>Schon während des Events</h3>
+          <p>Neue Fotos kannst du jederzeit nachladen. Berechnet werden nur die neuen Bilder, bereits vergebene Startnummern bleiben erhalten.</p>
         </article>
         <article class="feature">
           <h3>Nichts geht verloren</h3>
-          <p>Deine Entscheidungen werden automatisch gespeichert, sodass du jederzeit unterbrechen und später weitermachen kannst.</p>
+          <p>Jede Entscheidung wird sofort gespeichert und lässt sich rückgängig machen. Nach einer Pause oder einem Absturz machst du genau dort weiter.</p>
         </article>
         <article class="feature">
-          <h3>Export pro Fahrer</h3>
-          <p>Am Ende hat jeder Fahrer einen eigenen Ordner, bereit für Galerie, Shop oder Download-Link.</p>
+          <h3>Bezahlen mit SumUp</h3>
+          <p>Kartenzahlung über dein SumUp-Terminal direkt am Stand. Jeder Kauf wird automatisch dem richtigen Fahrer zugeordnet.</p>
         </article>
       </div>
     </div>
@@ -115,7 +109,6 @@
 
   <section id="kontakt" class="section cta">
     <div class="wrap narrow center">
-      <p class="eyebrow">Kontakt</p>
       <h2>Du fotografierst Rennen oder Trackdays?</h2>
       <p>
         Die Software befindet sich in Entwicklung. Wenn du sie an deinen eigenen Events
